@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Noir — Alta Gastronomia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR PERSONALIZADO -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-ornament">✦</span>
+        <span class="logo-name">Maison Noir</span>
+        <span class="logo-ornament">✦</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero"     class="nav-link">Início</a></li>
+        <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+        <li><a href="#sobre"    class="nav-link">História</a></li>
+        <li><a href="#contato"  class="nav-link">Reservas</a></li>
+      </ul>
+      <a href="#contato" class="nav-cta">Reservar Mesa</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&auto=format&fit=crop"
+        alt="Alta gastronomia"
+        class="hero-img"
+      />
+      <div class="hero-veil"></div>
+    </div>
+
+    <div class="hero-frame">
+      <div class="frame-corner tl"></div>
+      <div class="frame-corner tr"></div>
+      <div class="frame-corner bl"></div>
+      <div class="frame-corner br"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Alta Gastronomia &nbsp;·&nbsp; Desde 2004</p>
+      <h1 class="hero-title">
+        <span class="line-1">Uma experiência</span>
+        <span class="line-2"><em>além</em> do sabor</span>
+      </h1>
+      <div class="hero-divider">
+        <span></span><span class="diamond">◆</span><span></span>
+      </div>
+      <p class="hero-sub">
+        Onde cada prato é uma obra de arte e cada noite, uma memória inesquecível.
+      </p>
+      <div class="hero-actions">
+        <a href="#cardapio" class="btn btn-gold">Explorar Cardápio</a>
+        <a href="#contato"  class="btn btn-ghost">Reservar Mesa</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Rolar</span>
+    </div>
+  </section>
+
+  <!-- STRIP DE VALORES -->
+  <section class="valores">
+    <div class="valores-inner">
+      <div class="valor-item">
+        <span class="valor-icon">◈</span>
+        <strong>Ingredientes Nobres</strong>
+        <p>Selecionados diariamente nos melhores fornecedores</p>
+      </div>
+      <div class="valor-sep">✦</div>
+      <div class="valor-item">
+        <span class="valor-icon">◈</span>
+        <strong>Chef Premiado</strong>
+        <p>20 anos de experiência em cozinha franco-brasileira</p>
+      </div>
+      <div class="valor-sep">✦</div>
+      <div class="valor-item">
+        <span class="valor-icon">◈</span>
+        <strong>Ambiente Exclusivo</strong>
+        <p>Salão íntimo com capacidade para 40 convidados</p>
+      </div>
+      <div class="valor-sep">✦</div>
+      <div class="valor-item">
+        <span class="valor-icon">◈</span>
+        <strong>Adega Selecionada</strong>
+        <p>Mais de 180 rótulos de vinhos importados</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section class="cardapio" id="cardapio">
+    <div class="section-wrap">
+      <header class="section-header reveal">
+        <p class="eyebrow">Nossa Culinária</p>
+        <h2 class="section-title">O Cardápio</h2>
+        <div class="title-ornament">
+          <span></span><span class="diamond">◆</span><span></span>
+        </div>
+        <p class="section-sub">
+          Cada prato é concebido com precisão técnica e paixão criativa,
+          harmonizando tradição e vanguarda em cada garfada.
+        </p>
+      </header>
+
+      <div class="cardapio-tabs reveal" id="cardapioTabs">
+        <button class="tab active" data-categoria="todos">Todos</button>
+        <button class="tab" data-categoria="principais">Principais</button>
+        <button class="tab" data-categoria="frutos-do-mar">Frutos do Mar</button>
+        <button class="tab" data-categoria="massas">Massas</button>
+        <button class="tab" data-categoria="sobremesas">Sobremesas</button>
+      </div>
+
+      <div class="pratos-grid" id="pratosGrid">
+        <!-- Preenchido pelo JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-inner">
+      <div class="sobre-visual reveal">
+        <div class="sobre-img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=900&auto=format&fit=crop"
+            alt="Interior do Maison Noir"
+            loading="lazy"
+          />
+        </div>
+        <div class="sobre-plaque">
+          <span class="plaque-num">20</span>
+          <span class="plaque-text">anos de<br />excelência</span>
+        </div>
+      </div>
+
+      <div class="sobre-texto reveal">
+        <p class="eyebrow">Nossa História</p>
+        <h2 class="section-title">Uma herança<br /><em>gastronômica</em></h2>
+        <div class="title-ornament left">
+          <span></span><span class="diamond">◆</span><span></span>
+        </div>
+        <p class="sobre-p">
+          O Maison Noir nasceu do sonho do Chef Renato Villard de trazer à mesa brasileira
+          a sofisticação das bistrôs parisienses aliada à riqueza dos sabores locais.
+          Em 2004, abriu suas portas em um casarão histórico, tornando-se rapidamente
+          referência em alta gastronomia.
+        </p>
+        <p class="sobre-p">
+          Com ingredientes selecionados diariamente, técnicas apuradas e um ambiente que celebra
+          a arte e o prazer, cada jantar é uma narrativa única — uma celebração
+          dos sentidos que começa antes do primeiro prato e permanece muito depois da última taça.
+        </p>
+        <div class="sobre-stats">
+          <div class="stat">
+            <span class="stat-n">20<em>+</em></span>
+            <span class="stat-l">Anos de história</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">180<em>+</em></span>
+            <span class="stat-l">Rótulos na adega</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">4<em>★</em></span>
+            <span class="stat-l">Guia Michelin</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn btn-gold">Fazer uma Reserva</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA ATMOSFÉRICA -->
+  <section class="atmosfera">
+    <div class="atmosfera-grid">
+      <div class="atm-item atm-large">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900&auto=format&fit=crop" alt="Mesa elegante" loading="lazy" />
+      </div>
+      <div class="atm-col">
+        <div class="atm-item">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&auto=format&fit=crop" alt="Prato gourmet" loading="lazy" />
+        </div>
+        <div class="atm-item">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&auto=format&fit=crop" alt="Vinho selecionado" loading="lazy" />
+        </div>
+      </div>
+    </div>
+    <div class="atmosfera-caption">
+      <p>
+        <em>"A mesa é o único lugar</em><br />
+        onde não nos entediamos<br />
+        no primeiro momento."<br />
+        <small>— Brillat-Savarin</small>
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTATO & RESERVAS -->
+  <section class="contato" id="contato">
+    <div class="contato-inner">
+      <div class="contato-info reveal">
+        <p class="eyebrow">Encontre-nos</p>
+        <h2 class="section-title">Reservas &amp;<br /><em>Visitas</em></h2>
+        <div class="title-ornament left">
+          <span></span><span class="diamond">◆</span><span></span>
+        </div>
+
+        <div class="info-block">
+          <span class="info-icon">◈</span>
+          <div>
+            <strong>Endereço</strong>
+            <p>Rua Augusta, 1.847 — Jardins<br />São Paulo, SP — CEP 01413-000</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-icon">◈</span>
+          <div>
+            <strong>Telefone &amp; Reservas</strong>
+            <p>(11) 3456-7890</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-icon">◈</span>
+          <div>
+            <strong>Horário de Funcionamento</strong>
+            <p>
+              Terça a Sábado: 19h às 23h30<br />
+              Domingo: 12h30 às 16h (almoço especial)
+            </p>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/5511987654321?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20uma%20mesa."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-whatsapp"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Reservar Mesa no WhatsApp
+        </a>
+      </div>
+
+      <div class="contato-foto reveal">
+        <div class="foto-frame">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop"
+            alt="Salão Maison Noir"
+            loading="lazy"
+          />
+          <div class="foto-ornament-frame"></div>
+        </div>
+        <div class="dress-code">
+          <span>◆</span>
+          <span>Traje: Passeio Completo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <p class="logo-line">
+          <span class="logo-ornament">✦</span>
+          <span class="logo-name">Maison Noir</span>
+          <span class="logo-ornament">✦</span>
+        </p>
+        <p class="footer-tagline">Alta Gastronomia · São Paulo</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">História</a>
+        <a href="#contato">Reservas</a>
+      </nav>
+      <p class="footer-copy">© 2025 Maison Noir. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
